@@ -1,0 +1,203 @@
+{
+    "asset": {
+        "version": "2.0",
+        "generator": "Tripo"
+    },
+    "extensionsUsed": [
+        "KHR_materials_volume",
+        "FB_ngon_encoding"
+    ],
+    "accessors": [
+        {
+            "bufferView": 3,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 45542,
+            "type": "VEC3",
+            "max": [
+                0.272918701171875,
+                0.978546142578125,
+                0.04071044921875
+            ],
+            "min": [
+                -0.272918701171875,
+                0.0,
+                -0.04071044921875
+            ]
+        },
+        {
+            "bufferView": 4,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 45542,
+            "type": "VEC3",
+            "max": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "min": [
+                -1.0,
+                -1.0,
+                -1.0
+            ]
+        },
+        {
+            "bufferView": 5,
+            "byteOffset": 0,
+            "componentType": 5126,
+            "count": 45542,
+            "type": "VEC2",
+            "max": [
+                1.0,
+                1.0
+            ],
+            "min": [
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "bufferView": 6,
+            "byteOffset": 0,
+            "componentType": 5125,
+            "count": 231657,
+            "type": "SCALAR",
+            "max": [
+                45541
+            ],
+            "min": [
+                0
+            ]
+        }
+    ],
+    "buffers": [
+        {
+            "byteLength": 3149648
+        }
+    ],
+    "bufferViews": [
+        {
+            "buffer": 0,
+            "byteOffset": 0,
+            "byteLength": 327365
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 327368,
+            "byteLength": 224517
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 551888,
+            "byteLength": 213785
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 765676,
+            "byteLength": 546504,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 1312180,
+            "byteLength": 546504,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 1858684,
+            "byteLength": 364336,
+            "target": 34962
+        },
+        {
+            "buffer": 0,
+            "byteOffset": 2223020,
+            "byteLength": 926628,
+            "target": 34963
+        }
+    ],
+    "images": [
+        {
+            "name": "bus+stop+sign+3d+model_basecolor.jpg",
+            "bufferView": 0,
+            "mimeType": "image/jpeg"
+        },
+        {
+            "name": "bus+stop+sign+3d+model_rm.jpg",
+            "bufferView": 1,
+            "mimeType": "image/jpeg"
+        },
+        {
+            "name": "bus+stop+sign+3d+model_normal.jpg",
+            "bufferView": 2,
+            "mimeType": "image/jpeg"
+        }
+    ],
+    "materials": [
+        {
+            "name": "tripo_material_dc8247b5-99bb-4443-b70c-3810a5df3443",
+            "pbrMetallicRoughness": {
+                "baseColorTexture": {
+                    "index": 0
+                },
+                "metallicRoughnessTexture": {
+                    "index": 1
+                }
+            },
+            "normalTexture": {
+                "index": 2
+            }
+        }
+    ],
+    "meshes": [
+        {
+            "name": "meshes[0]",
+            "primitives": [
+                {
+                    "mode": 4,
+                    "material": 0,
+                    "indices": 3,
+                    "attributes": {
+                        "POSITION": 0,
+                        "NORMAL": 1,
+                        "TEXCOORD_0": 2
+                    }
+                }
+            ]
+        }
+    ],
+    "nodes": [
+        {
+            "name": "tripo_node_dc8247b5-99bb-4443-b70c-3810a5df3443",
+            "mesh": 0
+        }
+    ],
+    "samplers": [
+        {},
+        {},
+        {}
+    ],
+    "scenes": [
+        {
+            "nodes": [
+                0
+            ]
+        }
+    ],
+    "textures": [
+        {
+            "source": 0,
+            "sampler": 0
+        },
+        {
+            "source": 1,
+            "sampler": 1
+        },
+        {
+            "source": 2,
+            "sampler": 2
+        }
+    ],
+    "scene": 0
+}
